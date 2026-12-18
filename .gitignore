@@ -1,0 +1,11 @@
+# Packages, if you ever add any: anyone can install them again with npm install
+node_modules/
+
+# Files your computer adds by itself
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# What Vite builds: Netlify and Vercel build it again from your code
+dist/
